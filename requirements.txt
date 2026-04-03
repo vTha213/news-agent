@@ -1,0 +1,3 @@
+agno
+ddgs
+python-dotenv
